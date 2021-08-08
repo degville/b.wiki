@@ -695,7 +695,7 @@ The TriggeredNoteSequencer is just like the NoteSequencer except that rather tha
 
 ```json
     {
-        "type" : "TriggerNoteSequencer",
+        "type" : "TriggeredNoteSequencer",
         "analogOutput" : 2,
         "triggerInput" : 1,
         "gateOutput" : 1,
